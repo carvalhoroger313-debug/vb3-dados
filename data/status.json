@@ -1,0 +1,25 @@
+{
+ "gerado": "2026-12-15T00:02Z",
+ "empresas": 324,
+ "tickers": 454,
+ "arquivos": [
+  "cad_cia_aberta.csv",
+  "dfp_cia_aberta_2014.zip",
+  "dfp_cia_aberta_2015.zip",
+  "dfp_cia_aberta_2016.zip",
+  "dfp_cia_aberta_2017.zip",
+  "dfp_cia_aberta_2018.zip",
+  "dfp_cia_aberta_2019.zip",
+  "dfp_cia_aberta_2020.zip",
+  "dfp_cia_aberta_2021.zip",
+  "dfp_cia_aberta_2022.zip",
+  "dfp_cia_aberta_2023.zip",
+  "dfp_cia_aberta_2024.zip",
+  "dfp_cia_aberta_2025.zip",
+  "dfp_cia_aberta_2026.zip",
+  "fca_cia_aberta_2025.zip",
+  "fca_cia_aberta_2026.zip",
+  "itr_cia_aberta_2025.zip",
+  "itr_cia_aberta_2026.zip"
+ ]
+}
