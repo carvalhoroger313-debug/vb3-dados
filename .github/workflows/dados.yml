@@ -20,6 +20,7 @@ jobs:
       - run: pip install "pandas>=2.1" "requests>=2.31"
       - run: python cvm.py --anos 12 --saida data
       - run: python sanear.py data
+      - run: python fii.py
       - run: |
           git config user.name "robo-cvm"
           git config user.email "robo-cvm@users.noreply.github.com"
